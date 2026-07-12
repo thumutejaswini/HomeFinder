@@ -1,0 +1,53 @@
+.saved-container{
+  min-height:100vh;
+  background:#f8fafc;
+  padding:40px;
+}
+
+.saved-container h1{
+  margin-bottom:30px;
+}
+
+.saved-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:25px;
+}
+
+.saved-card{
+  background:white;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.saved-card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.saved-content{
+  padding:20px;
+}
+
+.saved-content h4{
+  color:#2563eb;
+  margin:10px 0;
+}
+
+.saved-content button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:#2563eb;
+  color:white;
+  cursor:pointer;
+}
+
+@media(max-width:768px){
+  .saved-container{
+    padding:20px;
+  }
+}

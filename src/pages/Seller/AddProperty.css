@@ -1,0 +1,100 @@
+.add-property-container{
+  min-height:100vh;
+  background:#f8fafc;
+  padding:40px;
+}
+
+.add-property-card{
+  max-width:1000px;
+  margin:auto;
+  background:white;
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.add-property-card h1{
+  margin-bottom:30px;
+  color:#0f172a;
+}
+
+.property-form{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+}
+
+.property-form input,
+.property-form select,
+.property-form textarea{
+  width:100%;
+  padding:15px;
+  border:1px solid #ddd;
+  border-radius:10px;
+  font-size:15px;
+}
+
+.property-form textarea{
+  grid-column:span 2;
+  resize:none;
+}
+
+.property-form input[type="file"]{
+  grid-column:span 2;
+}
+
+.property-form button{
+  grid-column:span 2;
+  padding:15px;
+  background:#2563eb;
+  color:white;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:16px;
+}
+
+
+
+.file-upload{
+  grid-column:span 2;
+}
+
+.file-upload label{
+  display:block;
+  margin-bottom:10px;
+  font-weight:600;
+}
+
+.preview-container{
+  grid-column:span 2;
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+}
+
+.preview-image{
+  width:120px;
+  height:120px;
+  object-fit:cover;
+  border-radius:10px;
+  border:1px solid #ddd;
+}
+
+@media(max-width:768px){
+
+  .property-form{
+    grid-template-columns:1fr;
+  }
+
+  .property-form textarea,
+  .property-form input[type="file"],
+  .property-form button{
+    grid-column:span 1;
+  }
+
+  .add-property-card{
+    padding:20px;
+  }
+
+}

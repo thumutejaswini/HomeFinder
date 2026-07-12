@@ -1,0 +1,35 @@
+.search-filter{
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr 1fr auto;
+  gap:15px;
+  margin-bottom:40px;
+  background:white;
+  padding:20px;
+  border-radius:20px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.search-filter input,
+.search-filter select{
+  padding:14px;
+  border:1px solid #ddd;
+  border-radius:10px;
+  outline:none;
+}
+
+.search-filter button{
+  padding:14px 24px;
+  background:#2563eb;
+  color:white;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+@media(max-width:992px){
+
+  .search-filter{
+    grid-template-columns:1fr;
+  }
+
+}

@@ -1,0 +1,39 @@
+.property-list-page{
+  padding:120px 8% 80px;
+  background:#f8fafc;
+  min-height:100vh;
+}
+
+.property-header{
+  text-align:center;
+  margin-bottom:50px;
+}
+
+.property-header h1{
+  font-size:48px;
+  margin-bottom:15px;
+}
+
+.property-header p{
+  color:#64748b;
+  max-width:700px;
+  margin:auto;
+}
+
+.property-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:30px;
+}
+
+@media(max-width:768px){
+
+  .property-header h1{
+    font-size:34px;
+  }
+
+  .property-list-page{
+    padding:100px 5% 50px;
+  }
+
+}

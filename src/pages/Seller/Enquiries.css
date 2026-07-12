@@ -1,0 +1,76 @@
+.enquiries-container{
+  min-height:100vh;
+  background:#f8fafc;
+  padding:40px;
+}
+
+.enquiries-container h1{
+  margin-bottom:30px;
+  color:#0f172a;
+}
+
+.table-wrapper{
+  background:white;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+th{
+  background:#2563eb;
+  color:white;
+  padding:18px;
+  text-align:left;
+}
+
+td{
+  padding:18px;
+  border-bottom:1px solid #e5e7eb;
+}
+
+tr:hover{
+  background:#f8fafc;
+}
+
+.status{
+  padding:6px 12px;
+  border-radius:20px;
+  font-size:14px;
+  font-weight:600;
+}
+
+.new{
+  background:#dbeafe;
+  color:#2563eb;
+}
+
+.viewed{
+  background:#fef3c7;
+  color:#d97706;
+}
+
+.closed{
+  background:#dcfce7;
+  color:#16a34a;
+}
+
+@media(max-width:768px){
+
+  .enquiries-container{
+    padding:20px;
+  }
+
+  .table-wrapper{
+    overflow-x:auto;
+  }
+
+  table{
+    min-width:700px;
+  }
+
+}

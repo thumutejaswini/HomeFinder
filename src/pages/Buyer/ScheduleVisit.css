@@ -1,0 +1,61 @@
+.visit-container{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#f8fafc;
+  padding:40px;
+}
+
+.visit-card{
+  width:100%;
+  max-width:700px;
+  background:white;
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.visit-card h1{
+  margin-bottom:10px;
+}
+
+.visit-card p{
+  margin-bottom:25px;
+  color:#64748b;
+}
+
+.visit-form{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.visit-form input,
+.visit-form textarea{
+  padding:15px;
+  border:1px solid #ddd;
+  border-radius:10px;
+}
+
+.visit-form button{
+  padding:15px;
+  border:none;
+  border-radius:10px;
+  background:#2563eb;
+  color:white;
+  cursor:pointer;
+  font-size:16px;
+}
+
+@media(max-width:768px){
+
+  .visit-container{
+    padding:20px;
+  }
+
+  .visit-card{
+    padding:25px;
+  }
+
+}
